@@ -107,11 +107,11 @@ Report a security problem privately: see [SECURITY.md](SECURITY.md).
   yourself and set its path in Settings.
 - Builds are not yet code-signed.
 
-## Licence
+## License
 
 combynr:core is free to use, including at work. It is proprietary freeware: you may not
 modify, resell, redistribute or reverse engineer it. See [LICENSE](LICENSE).
-Third-party components keep their own open-source licences, see
+Third-party components keep their own open-source licenses, see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 Questions and bug reports: [open an issue](../../issues).

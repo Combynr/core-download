@@ -1,25 +1,25 @@
 # Third-Party Notices
 
 combynr:core is proprietary freeware (see `LICENSE`). It includes and uses the
-third-party software below, each under its own licence. The installed app carries the
-full licence texts in its `licenses` folder.
+third-party software below, each under its own license. The installed app carries the
+full license texts in its `licenses` folder.
 
 ## Included in the installed app
 
-| Component | Licence | Source |
+| Component | License | Source |
 |---|---|---|
 | llama.cpp (`llama-server` and its libraries) | MIT | https://github.com/ggml-org/llama.cpp |
 | whisper.cpp (`whisper-cli`, Windows only) | MIT | https://github.com/ggml-org/whisper.cpp |
-| CPython 3.12 (the interpreter that runs sandboxed scripts, and the app's own runtime), with the libraries it bundles (OpenSSL, SQLite, libffi, zlib, bzip2, xz and others) | PSF License 2.0 and the bundled libraries' own licences | https://www.python.org and https://github.com/astral-sh/python-build-standalone |
+| CPython 3.12 (the interpreter that runs sandboxed scripts, and the app's own runtime), with the libraries it bundles (OpenSSL, SQLite, libffi, zlib, bzip2, xz and others) | PSF License 2.0 and the bundled libraries' own licenses | https://www.python.org and https://github.com/astral-sh/python-build-standalone |
 | Nuitka runtime (the compiler support code linked into the app) | Apache 2.0 | https://nuitka.net |
 | The Python packages listed below | as listed | as listed |
 
 ## Downloaded on request
 
-| Component | Licence | Source |
+| Component | License | Source |
 |---|---|---|
 | ggml-base.en speech model | MIT (originally OpenAI Whisper) | whisper.cpp model repository on Hugging Face: https://huggingface.co/ggerganov/whisper.cpp |
-| llama.cpp CUDA build and NVIDIA CUDA runtime (Windows, optional) | MIT; NVIDIA's licence terms for the CUDA runtime | https://github.com/ggml-org/llama.cpp |
+| llama.cpp CUDA build and NVIDIA CUDA runtime (Windows, optional) | MIT; NVIDIA's license terms for the CUDA runtime | https://github.com/ggml-org/llama.cpp |
 
 ## Code adapted into the app
 
@@ -54,7 +54,7 @@ SOFTWARE.
 
 Packages installed in the API virtual environment, excluding pip and the project itself.
 
-| Package | Version | Licence |
+| Package | Version | License |
 |---|---|---|
 | annotated-doc | 0.0.7 | MIT |
 | annotated-types | 0.8.0 | MIT |
@@ -98,10 +98,10 @@ Packages installed in the API virtual environment, excluding pip and the project
 
 ## JavaScript packages
 
-Production dependency tree of `web/` (`npm ls --omit=dev --all`). Licences are read from each package's `package.json` in `web/node_modules`.
-Entries marked "see package" were not installed in `web/node_modules` on the build machine (platform-specific or peer-only packages), so their licence was not read.
+Production dependency tree of `web/` (`npm ls --omit=dev --all`). Licenses are read from each package's `package.json` in `web/node_modules`.
+Entries marked "see package" were not installed in `web/node_modules` on the build machine (platform-specific or peer-only packages), so their license was not read.
 
-| Package | Version | Licence |
+| Package | Version | License |
 |---|---|---|
 | @emnapi/runtime | 1.11.3 | MIT |
 | @img/colour | 1.1.0 | MIT |
